@@ -10,7 +10,7 @@ const initialState: CounterState = {
   total: 0,
 };
 
-const counterSlice = createSlice({
+export const counterSlice = createSlice({
   name: "counter",
   initialState,
   reducers: {
